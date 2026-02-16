@@ -71,7 +71,36 @@ body {
     left: -100px;
     animation-delay: 15s;
 }
-
+.shooting-star:nth-child(4) {
+    top: 45%;
+    left: -150px;
+    animation-delay: 10s;
+}
+.shooting-star:nth-child(5) {
+    top: 60%;
+    left: -150px;
+    animation-delay: 46s;
+}
+.shooting-star:nth-child(6) {
+    top: 50%;
+    left: -120px;
+    animation-delay: 15s;
+}
+.shooting-star:nth-child(7) {
+    top: -10%;
+    left: -120px;
+    animation-delay: 20s;
+}
+.shooting-star:nth-child(8) {
+    top: -20%;
+    left: -120px;
+    animation-delay: 7s;
+}
+.shooting-star:nth-child(9) {
+    top: -30%;
+    left: -120px;
+    animation-delay: 3s;
+}
 @keyframes twinkle {
 
     0%,
@@ -86,12 +115,12 @@ body {
 
 @keyframes shoot {
     0% {
-        transform: translateX(0) translateY(0) rotate(25deg);
-        opacity: 1;
+        transform: translateX(0) translateY(0) rotate(200deg);
+        opacity: 0.8;
     }
 
     100% {
-        transform: translateX(120vw) translateY(50vh) rotate(25deg);
+        transform: translateX(120vw) translateY(50vh) rotate(200deg);
         opacity: 0;
     }
 }

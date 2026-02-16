@@ -1,47 +1,77 @@
-<script setup></script>
+<script setup>
+const projects = ref([
+    {
+        id: 1,
+        name: "Dabba Dabba",
+        description:
+            "Created a dashboard for client, employee and financial management.",
+        tech: [
+            { name: "logos:nextjs-icon" },
+            { name: "devicon:nestjs" },
+            { name: "logos:docker-icon" },
+        ],
+    },
+    {
+        id: 2,
+        name: "CCME",
+        description:
+            "Created, Modified and Mainained a deployed website for CCME.",
+        tech: [
+            { name: "devicon:html5" },
+            { name: "devicon:css3" },
+            { name: "devicon:javascript" },
+        ],
+    },
+    {
+        id: 3,
+        name: "Blog Webapp",
+        description:
+            "Created a blog application, normal CRUD operations, with comments, likes and posts.",
+        tech: [{ name: "logos:nuxt-icon" }],
+    },
+    {
+        id: 4,
+        name: "Regear App",
+        description:
+            "Created a financial management application for the game Albion Online.",
+        tech: [{ name: "logos:nuxt-icon" }],
+    },
+]);
+</script>
 <template>
     <div class="projects">
-        <div class="project">
-            <h3>Dabba Dabba</h3>
-            <p>Created a dashboard for client, employee and financial management.</p>
-            <div class="tech">
-                <Icon name="logos:nextjs-icon" />
-                <Icon name="devicon:nestjs" />
-                <Icon name="logos:docker-icon" />
+        <div v-for="project in projects" :key="project.id" class="project">
+            <div>
+                <h3>{{ project.name }}</h3>
             </div>
-        </div>
-        <div class="project">CCME
-            <h3>CCME</h3>
-            <p>Created, Modified and Mainained a deployed website for CCME.</p>
+            <NuxtImg src="" />
+            <p>{{ project.description }}</p>
             <div class="tech">
-                <Icon name="devicon:html5" />
-                <Icon name="devicon:css3" />
-                <Icon name="devicon:javascript" />
-            </div>
-        </div>
-        <div class="project">Blog
-            <h3>Blog Webapp</h3>
-            <p>Created a blog application, normal CRUD operations, with comments, likes and posts .</p>
-            <div class="tech">*
-                <Icon name="logos:nuxt-icon" />
-            </div>
-        </div>
-        <div class="project">Regear
-            <h3>Regear App</h3>
-            <p>Created a financial management application for the game Albion Online.</p>
-            <div class="tech">
-                <Icon name="logos:nuxt-icon" />
+                <Icon v-for="(icon, index) in project.tech" :name="icon.name" :key="index" />
             </div>
         </div>
     </div>
 </template>
 <style scoped>
-.project {}
+.project {
+    width: 400px;
+    padding: 1em;
+    border-radius: 26px;
+    border: solid #282626;
+    display: flex;
+    text-align: left;
+    flex-direction: column;
+    align-items: center;
+}
 
 .projects {
     color: #efefef;
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    grid-template-rows: 2fr 1fr;
+    width: 1000px;
+    display: flex;
+    gap: 1em;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
 }
 </style>
