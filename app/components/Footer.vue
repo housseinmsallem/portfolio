@@ -1,6 +1,6 @@
 <template>
+    <p class="nda-note">*Projects that don't have links are under NDA</p>
     <div class="footer">
-
         <NuxtLink target="_blank" to="https://bsky.app/profile/houssmsallem.bsky.social">
             <NuxtImg class="socials" src="/images/bluesky.svg" />
         </NuxtLink>
@@ -29,5 +29,10 @@
     display: flex;
     justify-content: center;
     align-items: center;
+}
+.nda-note {
+    color: #efefef;
+    font-size: 0.8em;
+    margin-bottom: 1em;
 }
 </style>

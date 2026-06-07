@@ -11,7 +11,22 @@ import Projects from '~/components/Projects.vue'
       <div>
         <h1>Houssein Msallem</h1>
         <p>web developer based in <a class="tunisia external" href="https://www.google.com/search?q=tunisia"
-            target="_blank">Tunisia↗</a></p>
+            target="_blank">Tunisia↗</a>
+        </p>
+        <p>
+          Fresh Comp-Sci Grad, looking for work!
+        </p>
+        <p>
+
+          <NuxtLink class="cta-link" target="_blank" external to="https://wa.me/21699874805">
+            +216 99 874 805
+          </NuxtLink>
+        </p>
+        <p>
+          <NuxtLink class="cta-link" target="_blank" external to="mailto:housseinmsallem.dev@gmail.com">
+            housseinmsallem.dev@gmail.com
+          </NuxtLink>
+        </p>
         <!-- <NuxtLink class="cta-link" to="projects">
           <div class="cta-button">
             check out my projects!! <div class="cta-arrow">></div>
@@ -52,8 +67,8 @@ import Projects from '~/components/Projects.vue'
 }
 
 .cta-link {
-  text-decoration: none;
-  color: black;
+  text-decoration: underline;
+  color: #efefef;
 }
 
 .tunisia {
