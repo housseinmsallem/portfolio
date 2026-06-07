@@ -27,6 +27,8 @@ import Projects from '~/components/Projects.vue'
             housseinmsallem.dev@gmail.com
           </NuxtLink>
         </p>
+        <a class="cta-link" href="/MSALLEM Houssein.pdf" download target="_blank">Resume</a>
+
         <!-- <NuxtLink class="cta-link" to="projects">
           <div class="cta-button">
             check out my projects!! <div class="cta-arrow">></div>
